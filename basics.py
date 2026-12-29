@@ -57,7 +57,7 @@ print(build(records))"""
     print({book[0]: book[2] for book in books})
 
 
-average(records) """
+average(records)
 
 
 def build(records):
@@ -95,3 +95,22 @@ def make_counter():
 c = make_counter()
 print(c())
 print(c())
+"""
+
+
+"""Given a string, return the first character that doesn't repeat. If there isn't one, return None.
+"swiss" → "w"""
+
+
+def uniqueChar(string):
+    unique = {}
+    for ch in string:
+        unique[ch] = unique.get(ch, 0) + 1
+    for ch in string:
+        if unique[ch] == 1:
+            return ch
+
+    return None
+
+
+print(uniqueChar("ooyeea"))
